@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Chatbot</title>
+  <link rel="stylesheet" href="css1.css">
+  <style>
+   
+    .suggestions {
+      position: relative;
+      display: inline-block;
+      width: calc(100% - 110px);
+      vertical-align: top;
+    }
+    .suggestions-list {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 40px;
+      background: #fff;
+      border: 1px solid #ddd;
+      max-height: 180px;
+      overflow-y: auto;
+      z-index: 50;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      padding: 6px 0;
+      border-radius: 4px;
+    }
+    .suggestion-item {
+      padding: 8px 10px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .suggestion-item:hover {
+      background: #f2f6fb;
+    }
+    
+    #input { display: inline-block; width: 100%; padding:8px; box-sizing: border-box; }
+    #sendBtn { display: inline-block; width:100px; height:40px; margin-left:8px; vertical-align: top; }
+    .controls { margin-top: 8px; }
+  </style>
+</head>
+<body>
+
+<div id="chat">
+  <div id="messages" aria-live="polite"></div>
+
+  <div style="display:flex; gap:8px; align-items:flex-start;">
+    <div class="suggestions">
+      <input id="input" placeholder="Type a message..." autocomplete="off" />
+      <div id="suggestionsList" class="suggestions-list" style="display:none;"></div>
+    </div>
+
+    
+    <button id="sendBtn">Send</button>
+  </div>
+
+  
+  <button id="requestManualBtn" style="display:none; margin:8px 0;">Request manual reply</button>
+
+  <div class="controls">
+    <label style="display:inline-block; margin-right:12px;">
+      <input type="checkbox" id="flagManual"> Flag next message for manual reply
+    </label>
+  </div>
+
+  <div id="manualPanel" style="display:none; margin-top:10px;">
+    <textarea id="manualReply" placeholder="Type manual reply..." rows="3" style="width:100%;"></textarea>
+    <button id="sendManualBtn" style="margin-top:6px;">Send manual reply</button>
+  </div>
+</div>
+
+<script src="client.js" defer></script>
+</body>
+</html>

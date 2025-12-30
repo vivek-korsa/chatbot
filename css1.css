@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#chat {
+  width: 500px;
+  max-width: 100%;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+#messages {
+  height: 320px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: #fafafa;
+}
+
+#messages .user {
+  color: #0a0;
+  margin: 4px 0;
+}
+
+#messages .bot {
+  color: #007;
+  margin: 4px 0;
+}
+
+#messages .error {
+  color: #a00;
+  margin: 4px 0;
+}
+
+#input {
+  width: calc(100% - 90px);
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+#sendBtn {
+  padding: 8px 12px;
+  margin-left: 6px;
+}
